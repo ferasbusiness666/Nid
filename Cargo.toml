@@ -1,0 +1,41 @@
+# Nib — native Windows word processor.
+# Workspace layout follows docs/PROJECT_SPEC.md §3 exactly.
+
+[workspace]
+resolver = "3"
+members = [
+    "app",
+    "crates/nib-core",
+    "crates/nib-docx",
+    "crates/nib-formats",
+    "crates/nib-render",
+    "crates/nib-ui",
+    "crates/nib-fonts",
+    "crates/nib-plugins",
+    "plugins-sdk",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+repository = "https://github.com/ferasbusiness666/Nid"
+
+[workspace.dependencies]
+# Version verified on crates.io 2026-07-05 (max stable 0.62.2).
+windows = "0.62.2"
+# Companion crate of `windows` 0.62: D2D APIs take Vector2 for points.
+windows-numerics = "0.3"
+
+nib-core = { path = "crates/nib-core" }
+nib-docx = { path = "crates/nib-docx" }
+nib-formats = { path = "crates/nib-formats" }
+nib-render = { path = "crates/nib-render" }
+nib-ui = { path = "crates/nib-ui" }
+nib-fonts = { path = "crates/nib-fonts" }
+nib-plugins = { path = "crates/nib-plugins" }
+nib-plugin-sdk = { path = "plugins-sdk" }
+
+[profile.release]
+lto = "thin"

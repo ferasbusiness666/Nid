@@ -1,0 +1,10 @@
+[package]
+name = "nib-core"
+description = "Nib document model: Document/Section/Paragraph/Run tree, rope text buffer, undo/redo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

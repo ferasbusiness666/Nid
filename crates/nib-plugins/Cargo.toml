@@ -1,0 +1,10 @@
+[package]
+name = "nib-plugins"
+description = "Nib plugin host: wasmtime WASM sandbox, permission gate, plugin API implementation"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

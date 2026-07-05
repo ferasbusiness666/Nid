@@ -1,0 +1,28 @@
+[package]
+name = "nib-app"
+description = "Nib — a fast, native Windows word processor"
+build = "build.rs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "nib"
+path = "src/main.rs"
+
+[dependencies]
+nib-ui.workspace = true
+
+[build-dependencies]
+# Maintained successor of `winres` (spec §1 "winres or current equivalent").
+# Version verified on crates.io 2026-07-05 (max stable 0.1.31).
+winresource = "0.1.31"
+
+[dev-dependencies]
+# Only for the `gen_icon` example (icon pipeline, spec §8):
+# app.svg → PNGs (resvg) → multi-res app.ico (ico crate).
+# Versions verified on crates.io 2026-07-05.
+resvg = "0.47"
+ico = "0.5"

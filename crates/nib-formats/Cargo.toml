@@ -1,0 +1,10 @@
+[package]
+name = "nib-formats"
+description = "Secondary file formats for Nib: .txt, .rtf, PDF export (.odt later)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]

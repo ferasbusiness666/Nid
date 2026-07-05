@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Nib app icon, placeholder mark (spec §8): flat geometric pen nib,
+       white on indigo, no gradients. Source of truth for app.ico; regenerate
+       via the gen_icon example (see README). -->
+  <rect width="256" height="256" rx="56" fill="#4F46E5"/>
+  <!-- nib body: rounded shoulders tapering to a point -->
+  <path d="M128 222
+           C 116 196 88 164 82 116
+           C 77 78 99 48 128 48
+           C 157 48 179 78 174 116
+           C 168 164 140 196 128 222
+           Z"
+        fill="#FFFFFF"/>
+  <!-- breather hole -->
+  <circle cx="128" cy="118" r="13" fill="#4F46E5"/>
+  <!-- slit from hole to tip -->
+  <path d="M123 136 L128 214 L133 136 Z" fill="#4F46E5"/>
+</svg>
